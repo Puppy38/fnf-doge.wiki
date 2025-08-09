@@ -16,6 +16,6 @@ Some Images
 ![Main Menu](https://images.gamebanana.com/img/ss/mods/689219987c685.jpg)
 ![Pause Screen On Bopeebo](https://images.gamebanana.com/img/ss/mods/6892199f13988.jpg)
 Download Links
-https://gamebanana.com/dl/1491457
-https://gamebanana.com/dl/1492783
+V1 https://gamebanana.com/dl/1491457
+V2 https://gamebanana.com/dl/1492783
 Or Download It From This Github Repositorys Realeases Tab!
