@@ -9,9 +9,9 @@ in this song we see ghost kabosu (doge) and its 20 seconds long and after that t
 ![Fade Away Gameplay](http://youtube.com/shorts/ThBomoUi1RQ)
 Also The Monster, Winter Horrorland And Thorns Songs Now Have Health Drain Only On V2!
 And On Blammed Three Times Half Of The Full Health Bar Gets Removed Only On V2!
-Some Gameplay Of V1!
-![Week3 Gameplay](https://www.youtube.com/watch?v=4F_VbmPel4Q)
-![Bopeebo Gameplay](https://drive.google.com/file/d/1btY8SnEJ-kcWufYXZBjA_f9AsG4eVUB9/view)
+Some Gameplay Of V1
+Week3 Gameplay https://www.youtube.com/watch?v=4F_VbmPel4Q
+Bopeebo Gameplayhttps://drive.google.com/file/d/1btY8SnEJ-kcWufYXZBjA_f9AsG4eVUB9/view
 Some Images
 ![Main Menu](https://images.gamebanana.com/img/ss/mods/689219987c685.jpg)
 ![Pause Screen On Bopeebo](https://images.gamebanana.com/img/ss/mods/6892199f13988.jpg)
